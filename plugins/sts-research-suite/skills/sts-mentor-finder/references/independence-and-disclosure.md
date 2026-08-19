@@ -55,9 +55,9 @@ DISCLOSE it, which can disqualify the entry. Route the actual forms and wording 
    additional support). Free, merit-based programs such as RSI involve no payment and nothing
    to disclose on this axis. Paid is permitted; undisclosed paid is a disqualification risk.
 
-3. **AI-use disclosure** — separate axis, also routed to `sts-rules-wizard` (Task 5 and the
-   Ethics Statement, which certifies the report and responses were NOT constructed with AI
-   tools like ChatGPT). Mentioned here only so the student knows all three disclosures coexist.
+3. **AI-use disclosure** — separate axis, also routed to `sts-rules-wizard` (Task 5, the current
+   Acceptable AI Usage Chart and the Ethics Statement). Limited permitted assistance still needs
+   the required record/disclosure; prohibited AI authorship cannot be repaired by mentor structure.
 
 ## The Project Recommendation (Task 4b)
 

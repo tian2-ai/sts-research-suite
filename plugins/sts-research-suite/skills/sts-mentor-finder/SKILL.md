@@ -153,9 +153,9 @@ attributions.
   skill from facts the student supplies. If the student cannot point to a specific thing they
   did in a phase, the honest answer is that the mentor did that phase — say so; do not inflate.
 - The student MUST write their own emails and their own Task 6 responses. The recommender MUST
-  write their own letter. The STS Ethics Statement explicitly certifies that the research
-  report and application responses were NOT constructed with AI tools like ChatGPT. This skill
-  therefore STRUCTURES and CRITIQUES the student's own words and helps them brief a recommender
+  write their own letter. Task 5, the final Ethics Statement and the current Acceptable AI Usage
+  Chart must agree. This skill therefore STRUCTURES and CRITIQUES the student's own words and
+  helps them brief a recommender
   truthfully — it does not ghost-write emails, responses, or letters.
 - If a student asks you to overstate their independence or write a glowing letter for the
   mentor to sign, refuse and explain the disqualification risk.

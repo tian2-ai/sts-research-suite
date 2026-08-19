@@ -127,10 +127,10 @@ fabricate a finding, a dataset, or a "known" prior result to make a candidate lo
 When you cite a phenomenon or prior result, mark it as something the student must verify
 against the actual literature rather than asserting it as fact.
 
-The STS Ethics Statement explicitly certifies that the research, application responses, and
-essays were NOT constructed with AI tools like ChatGPT. This skill therefore only **scopes
-and stress-tests the student's own question** — it does not generate the project, write the
-report, or produce results. STS is an INDIVIDUAL competition: never advise collaborating with
+AI use must follow the current Acceptable AI Usage Chart. This skill therefore only **scopes and
+stress-tests the student's own question** — it does not supply an initial research plan, ready-made
+topic, submission prose, hypothesis, conclusion, citation, or result. The student must own, verify
+and disclose all permitted use. STS is an INDIVIDUAL competition: never advise collaborating with
 other high-school students on the project; a team-entangled idea is flagged ineligible, and
 honest mentor attribution + COI/payment/AI-use disclosure are routed to the sibling skills.
 

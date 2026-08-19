@@ -167,7 +167,7 @@ passion & commitment · likelihood of a research career · potential for breakth
   and trajectory.
 - **Bias awareness** — be conscious of unconscious bias re gender, race, socioeconomic background,
   school resources, and research-topic familiarity.
-- **AI-content detection** — flag suspected AI-generated content in essays/reports (generic
+- **AI authorship/integrity review** — flag suspected prohibited AI-generated content in essays/reports (generic
   language, lack of personal voice, inconsistent style). The application is **still scored** even
   when flagged; flagging feeds the integrity screen, not a zeroed score.
 - **Resource context** — judge achievement relative to available opportunity; under-resourced
@@ -183,7 +183,7 @@ and eligibility screens. Forms/approvals depth → `/sts-rules-wizard`.
 
 - **Required approvals:** IRB for human subjects · IACUC for animal research · risk assessments for
   hazardous materials · proper citations in the research paper.
-- **Prohibited / DQ-risk:** team projects with other high-school students · AI-generated essays or
+- **Prohibited / DQ-risk:** team projects with other high-school students · AI-authored essays or
   research reports (must be flagged) · research paper exceeding 20 pages (excluding title,
   abstract, bibliography) · plagiarism or uncited content.
 - **Mandatory sections:** the six 200-word contribution descriptions · research limitations (200w) ·

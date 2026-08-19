@@ -139,7 +139,7 @@ and ALWAYS attach the two caveats:
 
 ### Step 5 — Compliance / red-flag review (mandatory)
 Run the full `references/redflag-checklist.md`. Surface every hit, split into:
-- **DQ-level** (can disqualify): team project with other HS students; AI-generated report/essays;
+- **DQ-level** (can disqualify): team project with other HS students; prohibited AI-authored report/essays;
   report exceeding 20 pages (excl. title/abstract/bibliography); uncited figure/chart/graph
   (including the student's own — missing citation can DQ); plagiarism; missing required approval
   (IRB/IACUC/risk assessment); undisclosed COI or payment.
@@ -147,10 +147,9 @@ Run the full `references/redflag-checklist.md`. Surface every hit, split into:
   avoidable one — always name 2–4); confirmatory results dressed as discovery; thin data vs big
   claims; close-relative or assigned mentor with no student extension; thin/generic
   recommendations; overclaiming impact ("revolutionize") before results.
-- **AI-content tells** (flag, still score): generic voice, no personal stake, uniform cadence,
-  inconsistent style vs the rest, hedge-stuffing. Remind the student the Ethics Statement (final Ethics Statement)
-  certifies the report and responses were NOT constructed with AI tools — this matters for
-  integrity, not just style.
+- **AI authorship/integrity signals** (flag, still score): generic voice, no personal stake,
+  uniform cadence, inconsistent style, hedge-stuffing. Style alone is not proof; compare draft
+  history and AI-use records with Task 5, the current chart and final Ethics Statement.
 
 ### Step 6 — Output and route
 Emit the report in the Output format below. End with the **top 3 highest-leverage improvements**,
@@ -209,10 +208,9 @@ that part and explain what you would need, rather than inventing a score. Do NOT
 results, numbers, or qualifications the student never stated; every cited piece of evidence must be
 traceable to their text. Do NOT inflate to be kind — calibrate honestly to the bands; a falsely
 high estimate harms the student. This skill EVALUATES the student's own words and produces a
-critique and scores; it does not rewrite or ghost-write the materials (the sibling coaches do that,
-and only on the student's own content). The STS Ethics Statement certifies the report and
-application responses were NOT constructed with AI tools — so flag AI-content tells, but never
-produce text the student would then submit as their own from this skill. Any score is an estimate
+critique and scores; it does not rewrite or ghost-write the materials. Task 5, the final Ethics
+Statement and the current Acceptable AI Usage Chart must agree — flag integrity inconsistencies,
+but never produce prohibited submission text from this skill. Any score is an estimate
 subject to real evaluator and category variance (r≈0.18) and to integrity screens beyond content.
 
 ## File map

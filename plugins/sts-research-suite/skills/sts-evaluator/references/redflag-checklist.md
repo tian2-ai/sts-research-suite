@@ -15,9 +15,10 @@ verify it from the materials given, say "cannot verify — confirm with /sts-rul
       together with other HS students is ineligible. (Past team work must be DISCLOSED in Task 9 but
       cannot be the submitted project.) Tell: "we" throughout the report with no role split, a
       co-author who is a HS peer.
-- [ ] **AI-generated essays or research report.** The Ethics Statement (final Ethics Statement) certifies the
-      report and application responses were NOT constructed with AI tools (e.g., ChatGPT). See the
-      AI-content tells in Tier 3.
+- [ ] **Prohibited AI authorship or undisclosed use.** Apply the current Acceptable AI Usage Chart.
+      Limited assistance may be permitted with the required log/disclosure, but AI initial drafting
+      of the report/application, conclusions or citations is prohibited. Disclosure does not cure a
+      prohibited use.
 - [ ] **Research report exceeds 20 pages** (excluding title, abstract, bibliography per the rubric).
       If you have the PDF text, count pages. Over 20 → flag.
 - [ ] **Uncited figure / chart / graph — including the student's OWN.** Per the Citation Guide every
@@ -59,18 +60,20 @@ criterion it drags down.
       Recommendations (1b). (Student usually cannot control or see these — note, don't over-penalize.)
 - [ ] **Overclaiming impact** ("revolutionize", "will cure", "first ever") before results support
       it. Drags Scientific Validity (2a) and reads as immature in Scientific Potential (4b).
-- [ ] **No accessible layperson hook.** If the layperson summary (Task 10.1) is impenetrable, drags
-      Scientific Ability (4a, communication). → /sts-essay-coach
-- [ ] **Indistinct identity essay.** A generic "I love science" Potential essay drags 4b. → /sts-essay-coach
+- [ ] **Weak communication evidence.** If the report and Task 10 essays are impenetrable, generic,
+      or disconnected from the student's actual decisions, the scientific-potential signal is weak.
+      → /sts-essay-coach
+- [ ] **Indistinct personal essay.** A generic "I love science" essay weakens the holistic read.
+      → /sts-essay-coach
 - [ ] **No external validation.** No publication/first-authorship/top-fair/olympiad stamp is not a
       flag per se, but its presence is a strong differentiator; note its absence as a ceiling on 4b.
 
 ---
 
-## TIER 3 — AI-content tells (flag, still score; from rubric.json `ai_detection`)
-Look for these in the essays AND the report. Any hit → flag for the student to confirm the text is
-genuinely their own voice (the Ethics Statement certifies no AI construction). Do not accuse;
-report the signal and let the student verify.
+## TIER 3 — AI authorship/integrity signals (flag, still score)
+Look for these in the essays AND the report. A style signal is not proof. Ask for the student's
+draft history, AI-use log and verification record, then compare them with Task 5 and the official
+chart. Do not claim that prose style or a detector score establishes misconduct.
 
 - [ ] Generic, voice-less language; no personal stake or specific lived detail.
 - [ ] Uniform sentence cadence / rhythm across long stretches.

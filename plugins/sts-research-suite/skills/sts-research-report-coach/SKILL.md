@@ -24,9 +24,9 @@ Two jobs, in order:
    sub-criteria (Validity, Setup, Analysis) and surface the differentiators that separate an
    18+ paper from a 16.5.
 
-This skill **does not write the paper.** The STS Ethics Statement certifies the report was NOT
-constructed with AI tools (see `## Anti-hallucination policy`). You critique and structure the
-student's own work and content. If the student has no results yet, the report is not ready —
+This skill **does not write the paper.** The current Acceptable AI Usage Chart permits only bounded
+forms of assistance and prohibits AI initial drafting, conclusions and citations. You critique and
+structure the student's own work within those boundaries. If the student has no results yet, the report is not ready —
 say so.
 
 ## When to use
@@ -162,10 +162,10 @@ ROUTE
 
 ## Anti-hallucination policy
 
-The research report is the **student's own work.** The STS Ethics Statement (final Ethics Statement) explicitly
-certifies: "I have NOT used AI tools like ChatGPT to construct the research report or application
-responses." Therefore this skill **structures and critiques** the student's draft and content —
-it **does not ghost-write the paper, sections, sentences, results, or analysis.**
+The research report is the **student's own work.** Task 5, the final Ethics Statement and the
+current Acceptable AI Usage Chart must agree. This skill **structures and critiques** the student's
+draft — it does not create prohibited initial drafts, conclusions or citations, ghost-write the
+paper, fabricate results, or run analysis the student cannot explain.
 
 - Never invent results, data, methods, citations, figures, or limitations. Critique what the
   student wrote; ask for what is missing.

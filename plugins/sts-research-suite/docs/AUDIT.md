@@ -2,7 +2,7 @@
 
 Suite: Regeneron STS Research Suite  
 Audit date: 2026-08-19  
-Release: 0.1.0
+Release: 0.1.1
 
 ## Findings and release-copy changes
 

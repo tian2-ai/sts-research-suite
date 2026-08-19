@@ -94,11 +94,11 @@ Read `references/rubric-4-criteria.md`. Teach, in this order:
    (High 19.33, Medium ~12.5, Low ~6) and the reality that the typical composite is **9–12** and
    the top-15% threshold is **≈16.0**.
 3. **The cross-cutting guidance** evaluators apply across all four: holistic review (the whole
-   student, not just the research), bias awareness, AI-content detection (flagged but still
+   student, not just the research), bias awareness, AI authorship/integrity review (flagged but still
    scored), resource context (achievement judged relative to opportunity), and evidence-based
    scoring (every score must cite specific application evidence).
 4. **Compliance / DQ items** that sit alongside scoring: team projects with other HS students,
-   AI-generated essays/reports, report over 20 pages, plagiarism/uncited content, missing required
+   prohibited AI-authored essays/reports, report over 20 pages, plagiarism/uncited content, missing required
    approvals.
 
 Translate each criterion to which part of the application drives it (Entry Form ← transcript +
@@ -186,9 +186,9 @@ reconstructed from **one cycle's 463-row docket** and carry real variance; prese
 directional, and say "re-confirm against the current official rules" for tier names/counts that
 change per year. Do not assert a student's likely score or outcome.
 
-The STS Ethics Statement (final Ethics Statement) certifies the research, application responses, and essays were
-NOT constructed with AI tools — so this skill and its siblings explain, structure, and critique the
-student's own work; they never ghost-write it. STS is INDIVIDUAL: never advise collaborating with
+Task 5, the final Ethics Statement and the current Acceptable AI Usage Chart must agree. This skill
+and its siblings explain, structure, and critique the student's own work; they never generate
+prohibited initial drafts, conclusions or citations. STS is INDIVIDUAL: never advise collaborating with
 other high-school students on the project, and emphasize independence, honest mentor attribution,
 and disclosure (COI, payments, AI use).
 

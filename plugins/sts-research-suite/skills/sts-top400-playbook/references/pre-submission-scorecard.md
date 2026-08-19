@@ -53,7 +53,8 @@ even disqualify. Grounded in rubric.json and the winner pattern analysis (see SK
 
 11. **Disclosures complete.** Task 5 AI use, additional support, payments and conflicts of interest,
     payments for research/coaching, and STEM-family disclosure (Task 1) are all answered honestly;
-    the final Ethics Statement Ethics Statement (report/responses NOT constructed with AI) can be signed truthfully.
+    Task 5, the retained AI-use log, the current Acceptable AI Usage Chart and the final Ethics
+    Statement are mutually consistent; no prohibited drafting/conclusion/citation use occurred.
     → `/sts-rules-wizard`.
 
 12. **Format / eligibility clean.** Report ≤20 pages, ≤4MB, not a scanned-image PDF, filename

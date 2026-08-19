@@ -171,7 +171,7 @@ likelihood of a research career; potential for breakthrough contributions.
 ## Cross-cutting evaluation guidance (from rubric.json `evaluation_guidelines`)
 - Holistic review: evaluate the whole student and trajectory, not just the best research.
 - Bias awareness: watch for bias from gender, race, SES, school resources, topic familiarity.
-- AI detection: flag suspected AI-generated content (generic language, no personal voice,
+- AI authorship/integrity review: flag suspected prohibited AI-generated content (generic language, no personal voice,
   inconsistent style) — but still score the application.
 - Rules violations: note team-project / prohibited-research / citation / ethics concerns — still
   score (the compliance pass is in `redflag-checklist.md`).

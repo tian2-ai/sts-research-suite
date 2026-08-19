@@ -200,9 +200,9 @@ Every floor judgment, differentiator, and red flag comes FROM the student's own 
 against `references/floor-and-differentiators.md` and the cited source files — never fabricated. If
 the student lacks a real hypothesis, method, or result, say so plainly and extract it; do not
 invent a result or a limitation on their behalf, and never tell them to claim work they did not do.
-The STS Ethics Statement (final Ethics Statement) certifies the research report and application responses were NOT
-constructed with AI tools — so this skill STRUCTURES strategy and CRITIQUES the student's own
-words, and routes the actual writing to the coach siblings; it does not ghost-write. Be honest that
+Task 5, the final Ethics Statement and the current Acceptable AI Usage Chart must agree. This skill
+STRUCTURES strategy and CRITIQUES the student's own words; it does not generate prohibited initial
+drafts, conclusions or citations. Be honest that
 ~19% reach OTT, that structural advantages are real correlates, and that scoring carries large
 category/evaluator variance (r ≈ 0.18) — never promise a score or a placement.
 
