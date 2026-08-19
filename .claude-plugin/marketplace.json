@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "sts-research-suite",
+  "description": "Bilingual STS 2027 skills for applications, compliance, reports, evidence, evaluation, mentors, essays, and topic strategy.",
+  "owner": {
+    "name": "Tian2 AI competition research contributors"
+  },
+  "plugins": [
+    {
+      "name": "sts-research-suite",
+      "description": "Bilingual STS 2027 skills for applications, compliance, reports, evidence, evaluation, mentors, essays, and topic strategy.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Tian2 AI competition research contributors"
+      },
+      "category": "education",
+      "source": "./plugins/sts-research-suite"
+    }
+  ]
+}

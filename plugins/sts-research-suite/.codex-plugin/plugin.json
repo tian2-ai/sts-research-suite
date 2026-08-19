@@ -1,0 +1,38 @@
+{
+  "name": "sts-research-suite",
+  "version": "0.1.0",
+  "description": "A bilingual Regeneron STS suite for application navigation, compliance, contribution evidence, reports, analysis, mentoring, essays, evaluation, and topic strategy.",
+  "author": {
+    "name": "Tian2 AI competition research contributors",
+    "url": "https://github.com/tian2-ai"
+  },
+  "homepage": "https://github.com/tian2-ai/sts-research-suite#readme",
+  "repository": "https://github.com/tian2-ai/sts-research-suite",
+  "license": "MIT",
+  "keywords": [
+    "regeneron-sts",
+    "student-research",
+    "science-competition",
+    "education"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Regeneron STS Research Suite",
+    "shortDescription": "Plan and audit a Regeneron STS application.",
+    "longDescription": "Eleven bilingual skills cover the current STS 2027 application map, topic and mentor strategy, compliance, research reports, data analysis, contribution attribution, essays, judging criteria, simulated evaluation, and Top 400 planning.",
+    "developerName": "Tian2 AI competition research contributors",
+    "category": "Education",
+    "websiteURL": "https://github.com/tian2-ai/sts-research-suite",
+    "capabilities": [
+      "Research",
+      "Analysis",
+      "Education"
+    ],
+    "defaultPrompt": [
+      "Map my STS 2027 application and build a deadline plan.",
+      "Audit my STS report, contribution evidence, and disclosures.",
+      "Evaluate my STS topic or draft against the judging criteria."
+    ],
+    "brandColor": "#0B5A83"
+  }
+}
